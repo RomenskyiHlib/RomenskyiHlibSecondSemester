@@ -1,0 +1,181 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="FontFamily\Comic_Jens_Free_Pro.ttf" />
+    <None Remove="Images\Arrow.png" />
+    <None Remove="Images\Bg Blackboard.png" />
+    <None Remove="Images\Bg GO.png" />
+    <None Remove="Images\Bg menu blur.png" />
+    <None Remove="Images\Bg menu.png" />
+    <None Remove="Images\Bg message.png" />
+    <None Remove="Images\Bg Win.png" />
+    <None Remove="Images\Class.png" />
+    <None Remove="Images\GameOver.png" />
+    <None Remove="Images\Guide.png" />
+    <None Remove="Images\Hangman.png" />
+    <None Remove="Images\hangmanAnimation\Hangman1.png" />
+    <None Remove="Images\hangmanAnimation\Hangman10.png" />
+    <None Remove="Images\hangmanAnimation\Hangman11.png" />
+    <None Remove="Images\hangmanAnimation\Hangman12.png" />
+    <None Remove="Images\hangmanAnimation\Hangman13.png" />
+    <None Remove="Images\hangmanAnimation\Hangman14.png" />
+    <None Remove="Images\hangmanAnimation\Hangman15.png" />
+    <None Remove="Images\hangmanAnimation\Hangman16.png" />
+    <None Remove="Images\hangmanAnimation\Hangman17.png" />
+    <None Remove="Images\hangmanAnimation\Hangman18.png" />
+    <None Remove="Images\hangmanAnimation\Hangman19.png" />
+    <None Remove="Images\hangmanAnimation\Hangman2.png" />
+    <None Remove="Images\hangmanAnimation\Hangman20.png" />
+    <None Remove="Images\hangmanAnimation\Hangman21.png" />
+    <None Remove="Images\hangmanAnimation\Hangman22.png" />
+    <None Remove="Images\hangmanAnimation\Hangman23.png" />
+    <None Remove="Images\hangmanAnimation\Hangman24.png" />
+    <None Remove="Images\hangmanAnimation\Hangman25.png" />
+    <None Remove="Images\hangmanAnimation\Hangman26.png" />
+    <None Remove="Images\hangmanAnimation\Hangman3.png" />
+    <None Remove="Images\hangmanAnimation\Hangman4.png" />
+    <None Remove="Images\hangmanAnimation\Hangman5.png" />
+    <None Remove="Images\hangmanAnimation\Hangman6.png" />
+    <None Remove="Images\hangmanAnimation\Hangman7.png" />
+    <None Remove="Images\hangmanAnimation\Hangman8.png" />
+    <None Remove="Images\hangmanAnimation\Hangman9.png" />
+    <None Remove="Images\Icon.png" />
+    <None Remove="Images\textBoxAnimation\TextBox1.png" />
+    <None Remove="Images\textBoxAnimation\TextBox2.png" />
+    <None Remove="Images\Title.png" />
+    <None Remove="Images\Win.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="FontFamily\Comic_Jens_Free_Pro.ttf">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Arrow.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Bg Blackboard.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Bg GO.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Bg menu blur.png" />
+    <Resource Include="Images\Bg menu.png" />
+    <Resource Include="Images\Bg message.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Bg Win.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Class.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\GameOver.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Guide.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Hangman.png" />
+    <Resource Include="Images\hangmanAnimation\Hangman1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman10.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman11.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman12.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman13.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman14.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman15.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman16.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman17.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman18.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman19.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman20.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman21.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman22.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman23.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman24.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman25.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman26.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman3.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman4.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman5.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman6.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman7.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman8.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\hangmanAnimation\Hangman9.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Icon.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\textBoxAnimation\TextBox1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\textBoxAnimation\TextBox2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Title.png" />
+    <Resource Include="Images\Win.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
+</Project>

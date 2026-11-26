@@ -1,0 +1,59 @@
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\bin\Debug\net8.0-windows\Hangman.exe
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\bin\Debug\net8.0-windows\Hangman.dll
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Communication.g.cs
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Gameplay.g.cs
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\GameplayResult.g.cs
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Menu.g.cs
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Message.g.cs
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\App.g.cs
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman_MarkupCompile.cache
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman_MarkupCompile.lref
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\App.baml
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Communication.baml
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Gameplay.baml
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\GameplayResult.baml
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Menu.baml
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Message.baml
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.g.resources
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.GeneratedMSBuildEditorConfig.editorconfig
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.AssemblyInfoInputs.cache
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.AssemblyInfo.cs
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.csproj.CoreCompileInputs.cache
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.dll
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\refint\Hangman.dll
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.pdb
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\bin\Debug\net8.0-windows\Hangman.deps.json
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\bin\Debug\net8.0-windows\Hangman.runtimeconfig.json
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\bin\Debug\net8.0-windows\Hangman.pdb
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\Hangman.genruntimeconfig.cache
+D:\Документи\2 курс\СМООП\Курсова робота\Project\Hangman\obj\Debug\net8.0-windows\ref\Hangman.dll
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\bin\Debug\net8.0-windows\Hangman.exe
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\bin\Debug\net8.0-windows\Hangman.deps.json
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\bin\Debug\net8.0-windows\Hangman.runtimeconfig.json
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\bin\Debug\net8.0-windows\Hangman.dll
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\bin\Debug\net8.0-windows\Hangman.pdb
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Communication.g.cs
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Gameplay.g.cs
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\GameplayResult.g.cs
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Menu.g.cs
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Message.g.cs
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\App.g.cs
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman_MarkupCompile.cache
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman_MarkupCompile.lref
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\App.baml
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Communication.baml
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Gameplay.baml
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\GameplayResult.baml
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Menu.baml
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Message.baml
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.g.resources
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.GeneratedMSBuildEditorConfig.editorconfig
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.AssemblyInfoInputs.cache
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.AssemblyInfo.cs
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.csproj.CoreCompileInputs.cache
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.sourcelink.json
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.dll
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\refint\Hangman.dll
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.pdb
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\Hangman.genruntimeconfig.cache
+D:\RomenskyiHlibSecondSemester\CourseWork\Project\Hangman\obj\Debug\net8.0-windows\ref\Hangman.dll
