@@ -22,9 +22,6 @@ namespace Hangman
             {
                 var uri = new Uri($"pack://application:,,,/Images/{picturePath}{i}.png", UriKind.Absolute);
                 var bitmap = new BitmapImage(uri);
-
-
-                bitmap.Freeze();
                 images.Add(bitmap);
                 
             }

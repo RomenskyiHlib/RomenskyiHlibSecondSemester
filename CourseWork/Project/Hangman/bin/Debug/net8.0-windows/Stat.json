@@ -1,14 +1,8 @@
 {
-  "Nickname": "Friend",
-  "Wins": 1,
-  "Defeats": 1,
-  "Letters": {
-    "І": 1,
-    "О": 1,
-    "З": 1,
-    "Л": 1,
-    "Н": 1
-  },
+  "Nickname": "Гліб",
+  "Wins": 0,
+  "Defeats": 2,
+  "Letters": {},
   "ExitEE": false,
   "HangmanEE": false,
   "WhoIAmEE": false
