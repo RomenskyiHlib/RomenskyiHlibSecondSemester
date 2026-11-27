@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Hangman.Service
 {
-    public class ValidationMethods
+    public static class ValidationMethods
     {
-        public string ValidNickNameCheck(string username)
+        public static string ValidNickNameCheck(string username)
         {
             if (string.IsNullOrWhiteSpace(username))
                 return "Ви нічого не забули?";

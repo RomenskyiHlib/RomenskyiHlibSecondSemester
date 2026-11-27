@@ -10,9 +10,9 @@ using System.Windows.Media;
 
 namespace Hangman
 {
-    internal class ButtonCreate
+    internal static class ButtonCreate
     {
-        public Button BCreate(int i, int j, int y,string alphabet)
+        public static Button BCreate(int i, int j, int y,string alphabet)
         {
             Button letter = new Button();
             letter.Name = alphabet[y].ToString();

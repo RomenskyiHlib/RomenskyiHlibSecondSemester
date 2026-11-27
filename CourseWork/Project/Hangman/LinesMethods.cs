@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Hangman
 {
-    internal class LinesMethods
+    internal static class LinesMethods
     {
         private static Random random = new Random();
         public static string GoodLines()

@@ -38,7 +38,7 @@ namespace Hangman
         {
             InitializeComponent();
 
-            viewModel = new MenuViewModel(new StatMethods(), new ValidationMethods());
+            viewModel = new MenuViewModel();
             viewModel.ShowMessage = ShowInfoMessage;
             viewModel.AskConfirm = ShowYesNoMessage;
             viewModel.RequestStartGame = StartGameRequested;
@@ -49,6 +49,11 @@ namespace Hangman
             animationMethods.HangmanAnimation(26, 1, "hangmanAnimation/Hangman");
             animationMethods.SetupTimer(90, Hangman);
             FadeInOutMethods.FadeOut(FadeOverlay, 0.9, HideFadeOverlay);
+        }
+
+        private async void Window_Loaded(object sender, RoutedEventArgs e)
+        {
+            await viewModel.InitializeState();
         }
 
         private void ShowInfoMessage(string message)

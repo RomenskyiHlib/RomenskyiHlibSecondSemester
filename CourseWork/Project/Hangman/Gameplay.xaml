@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:Hangman"
         mc:Ignorable="d"
         Icon="pack://application:,,,/Images/Icon.png"
-        Title="Гра" Height="650" Width="950" Closing="Window_Closing">
+        Title="Гра" Height="650" Width="950" Loaded="Window_Loaded" Closing="Window_Closing">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="0.4*"/>

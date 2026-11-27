@@ -12,29 +12,33 @@ using System.Threading.Tasks;
 
 namespace Hangman.Service
 {
-    public class StatMethods
+    public static class StatMethods
     {
-        private readonly JsonSerializerOptions jsonOptions = new() 
+        private static readonly JsonSerializerOptions jsonOptions = new() 
         { WriteIndented = true, Encoder = JavaScriptEncoder.Create(UnicodeRanges.BasicLatin, UnicodeRanges.Cyrillic) };
-        private string filePath = "Stat.json";
+        private static string filePath = "Stat.json";
 
-        public Statistics Load()
+        public static bool Exists()
         {
+            return File.Exists(filePath);
+        }
 
-            if (!File.Exists(filePath))
-                return new Statistics();
-
-            string json = File.ReadAllText(filePath);
-
-            return JsonSerializer.Deserialize<Statistics>(json, jsonOptions)
+        public static async Task<Statistics> LoadAsync()
+        {
+            using FileStream stream = new FileStream(filePath, FileMode.Open);
+            return await JsonSerializer.DeserializeAsync<Statistics>(stream, jsonOptions)
                    ?? new Statistics();
         }
 
-        public void Save(Statistics stats)
+        public static async Task SaveAsync(Statistics stats)
         {
-            if (stats == null) return;
-            string json = JsonSerializer.Serialize(stats, jsonOptions);
-            File.WriteAllText(filePath, json);
+            using FileStream stream = new FileStream(filePath, FileMode.Create);
+            await JsonSerializer.SerializeAsync(stream, stats, jsonOptions);
+        }
+
+        public static void Delete()
+        {
+            File.Delete(filePath);
         }
     }
 }

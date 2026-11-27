@@ -29,19 +29,25 @@ namespace Hangman
     {
         private DispatcherTimer visibilityTimer;
         private AnimationMethods animationMethods = new AnimationMethods();
-        private static StatMethods statMethods = new StatMethods();
-        private Statistics stat = statMethods.Load();
-        private List<string> lines = JsonSerializer.Deserialize<List<string>>(File.ReadAllText("Phrases.json")) ?? new List<string>();
+        private Statistics stat = new Statistics();
+        private List<string> lines = new List<string>();
         private int i = 0;
         public Communication()
         {   
             InitializeComponent();
             animationMethods.HangmanAnimation(2, 1, "textBoxAnimation/TextBox");
             animationMethods.SetupTimer(500, TextBox);
-            NextLine();
             FadeInOutMethods.FadeOut(FadeOverlay, 1.3, HideFadeOverlay);
             TimerForVisibility();
         }
+        private async void Window_Loaded(object sender, RoutedEventArgs e)
+        {
+            stat = await StatMethods.LoadAsync();
+            using FileStream stream = new FileStream("Phrases.json", FileMode.Open);
+            lines = await JsonSerializer.DeserializeAsync<List<string>>(stream) ?? new List<string>();
+            NextLine();
+        }
+
         private void HideFadeOverlay()
         {
             FadeOverlay.Visibility = Visibility.Collapsed;

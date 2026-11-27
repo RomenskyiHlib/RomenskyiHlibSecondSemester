@@ -12,15 +12,14 @@ namespace Hangman.ViewModel
 {
     public class GameplayViewModel : INotifyPropertyChanged
     {
-        private Word word;
-        private UpdateStatMethods updateStatMethods;
-        private StatMethods statMethods;
+        private Word? word;
 
         private string displayWord = string.Empty;
         private string dialogText = "Зіграємо у гру! Вибери правильну літеру.";
         private int mistakesCount = 0;
         private string easterEggSequence = "";
         private bool isEasterEgg = false;
+        private bool isProcessing = false;
 
         public Action? OnWrongLetter { get; set; }
         public Action? OnRoundFinished { get; set; }
@@ -78,30 +77,42 @@ namespace Hangman.ViewModel
 
         public ICommand GuessLetterCommand { get; }
 
-        public GameplayViewModel(UpdateStatMethods UpdateStatMethods, StatMethods StatMethods)
+        public GameplayViewModel()
         {
-            updateStatMethods = UpdateStatMethods;
-            statMethods = StatMethods;
-            word = new Word();
-
-            DisplayWord = word.MaskedWord();
-            GuessLetterCommand = new RelayCommand(HandleGuessLetter);
+            GuessLetterCommand = new RelayCommand(HandleGuessLetter, CanGuessLetter);
         }
 
-        private void HandleGuessLetter(object? parameter)
+        public async Task InitializeAsync()
         {
-            if (parameter == null)
+            word = await Word.CreateAsync();
+            DisplayWord = word.MaskedWord();
+            CommandManager.InvalidateRequerySuggested();
+        }
+
+        public async Task DefeatAsync()
+        {
+            await UpdateStatMethods.DefeatsAsync();
+        }
+
+        private bool CanGuessLetter(object? parameter)
+        {
+            return word != null && isProcessing == false;
+        }
+
+        private async void HandleGuessLetter(object? parameter)
+        {
+            if (parameter == null || word == null)
                 return;
 
             char letter = (char)parameter;
+            isProcessing = true;
+            CommandManager.InvalidateRequerySuggested();
 
             easterEggSequence = easterEggSequence + letter;
-            if (CheckEasterEggs())
-            {
+            if (await CheckEasterEggsAsync())
                 return;
-            }
 
-            updateStatMethods.FavLetter(letter);
+            await UpdateStatMethods.FavLetterAsync(letter);
 
             bool isCorrect = word.CheckLetter(letter);
             DialogText = LinesMethods.Reaction(isCorrect);
@@ -113,7 +124,7 @@ namespace Hangman.ViewModel
 
                 if (word.IsGuessed())
                 {
-                    updateStatMethods.Wins();
+                    await UpdateStatMethods.WinsAsync();
                     OnRoundFinished?.Invoke();
                 }
             }
@@ -124,17 +135,20 @@ namespace Hangman.ViewModel
 
                 if (MistakesCount == 6)
                 {
-                    updateStatMethods.Defeats();
+                    await UpdateStatMethods.DefeatsAsync();
                     OnRoundFinished?.Invoke();
                 }
             }
+
+            isProcessing = false;
+            CommandManager.InvalidateRequerySuggested();
         }
 
-        private bool CheckEasterEggs()
+        private async Task<bool> CheckEasterEggsAsync()
         {
             if (easterEggSequence.EndsWith("ВИХІД"))
             {
-                updateStatMethods.EasterEggExit();
+                await UpdateStatMethods.EasterEggExitAsync();
                 isEasterEgg = true;
                 ShowMessage?.Invoke("Хочете так втекти? Оригінально. За винахідливість цю гру зарахую як перемогу.");
                 CloseWithEasterEgg?.Invoke();
@@ -143,7 +157,7 @@ namespace Hangman.ViewModel
 
             if (easterEggSequence.EndsWith("ШИБЕН"))
             {
-                updateStatMethods.EasterEggHangman();
+                await UpdateStatMethods.EasterEggHangmanAsync();
                 isEasterEgg = true;
                 ShowMessage?.Invoke("ШИБЕНИЦЯ");
                 CloseWithEasterEgg?.Invoke();
@@ -152,9 +166,9 @@ namespace Hangman.ViewModel
 
             if (easterEggSequence.EndsWith("ХТОЯ"))
             {
-                updateStatMethods.EasterEggWhoIAm();
+                await UpdateStatMethods.EasterEggWhoIAmAsync();
                 isEasterEgg = true;
-                Statistics stat = statMethods.Load();
+                Statistics stat = await StatMethods.LoadAsync();
                 ShowMessage?.Invoke($"{stat.Nickname}, Перемоги: {stat.Wins}, Поразки: {stat.Defeats}");
                 CloseWithEasterEgg?.Invoke();
                 return true;

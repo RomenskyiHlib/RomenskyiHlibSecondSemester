@@ -10,56 +10,59 @@ using System.Windows.Controls;
 
 namespace Hangman.Service
 {
-    public class UpdateStatMethods
+    public static class UpdateStatMethods
     {
-        private static StatMethods statMethods = new StatMethods();
-        private Statistics stat = statMethods.Load();
-
-        public void Wins()
+        public static async Task WinsAsync()
         {
+            Statistics stat = await StatMethods.LoadAsync();
             stat.Wins += 1;
-            statMethods.Save(stat);
+            await StatMethods.SaveAsync(stat);
         }
 
-        public void Defeats()
+        public static async Task DefeatsAsync()
         {
+            Statistics stat = await StatMethods.LoadAsync();
             stat.Defeats += 1;
-            statMethods.Save(stat);
+            await StatMethods.SaveAsync(stat);
         }
 
-        public void FavLetter(char letter)
-        { 
+        public static async Task FavLetterAsync(char letter)
+        {
+            Statistics stat = await StatMethods.LoadAsync();
             stat.Letters ??= new Dictionary<char, int>();
             if (!stat.Letters.ContainsKey(letter))
                 stat.Letters[letter] = 1;
             else
                 stat.Letters[letter]++;
 
-            statMethods.Save(stat);
+            await StatMethods.SaveAsync(stat);
         }
-        public void EasterEggWhoIAm()
+        public static async Task EasterEggWhoIAmAsync()
         {
+            Statistics stat = await StatMethods.LoadAsync();
             if (!stat.WhoIAmEE)
             {
                 stat.WhoIAmEE = true;
-                statMethods.Save(stat);
+                await StatMethods.SaveAsync(stat);
             }
         }
-        public void EasterEggExit()
+        public static async Task EasterEggExitAsync()
         {
+            Statistics stat = await StatMethods.LoadAsync();
             if (!stat.ExitEE)
             {
-                Wins();
+                stat.Wins += 1;
                 stat.ExitEE = true;
-                statMethods.Save(stat);
+                await StatMethods.SaveAsync(stat);
             }
         }
-        public void EasterEggHangman()
+        public static async Task EasterEggHangmanAsync()
         {
+            Statistics stat = await StatMethods.LoadAsync();
             if (!stat.HangmanEE)
             {
                 stat.HangmanEE = true;
-                statMethods.Save(stat);
+                await StatMethods.SaveAsync(stat);
             }
         }
     }

@@ -11,13 +11,13 @@ namespace Hangman.Model
 {
     public class Statistics : INotifyPropertyChanged
     {
-        public string nickname;
-        public int wins;
-        public int defeats;
-        public Dictionary<Char, int>? letters;
-        public bool exitEE;
-        public bool hangmanEE;
-        public bool whoIAmEE;
+        private string nickname;
+        private int wins;
+        private int defeats;
+        private Dictionary<Char, int>? letters;
+        private bool exitEE;
+        private bool hangmanEE;
+        private bool whoIAmEE;
 
         public string Nickname
         {

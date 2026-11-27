@@ -13,8 +13,6 @@ namespace Hangman.ViewModel
 {
     public class MenuViewModel : INotifyPropertyChanged
     {
-        private StatMethods statMethods;
-        private ValidationMethods validationMethods;
         private Statistics stat = new Statistics();
         private string userNameInput;
         private bool isMenuButtonsVisible;
@@ -112,30 +110,23 @@ namespace Hangman.ViewModel
         public ICommand EraseDataCommand { get; }
         public ICommand QuitCommand { get; }
 
-        public MenuViewModel(StatMethods StatMethods, ValidationMethods validation)
+        public MenuViewModel()
         {
-            statMethods = StatMethods;
-            validationMethods = validation;
-
             StartGameCommand = new RelayCommand(_ => RequestStartGame?.Invoke());
             StatisticsCommand = new RelayCommand(_ => OpenStatistics());
             HideStatisticsCommand = new RelayCommand(_ => CloseStatistics());
             ConfirmNicknameCommand = new RelayCommand(_ => ConfirmNickname());
             EraseDataCommand = new RelayCommand(_ => EraseData());
             QuitCommand = new RelayCommand(_ => RequestClose?.Invoke());
-
-            InitializeState();
         }
 
-        private void InitializeState()
+        public async Task InitializeState()
         {
-            if (!File.Exists("Stat.json"))
-            {
+            if (!StatMethods.Exists())
                 NicknameMode(true);
-            }
             else
             {
-                Stat = statMethods.Load();
+                Stat = await StatMethods.LoadAsync();
                 NicknameMode(false);
             }
         }
@@ -144,7 +135,7 @@ namespace Hangman.ViewModel
         {
             IsNicknameBoxVisible = needNickname;
 
-            if (needNickname == true || IsStatsVisible == true)
+            if (needNickname || IsStatsVisible)
                 IsBlackVisible = true;
             else
                 IsBlackVisible = false;
@@ -166,21 +157,14 @@ namespace Hangman.ViewModel
         {
             IsStatsVisible = false;
 
-            if (IsNicknameBoxVisible == true)
-                IsBlackVisible = true;
-            else
-                IsBlackVisible = false;
-
-            if (IsNicknameBoxVisible == false)
-                IsMenuButtonsVisible = true;
-            else
-                IsMenuButtonsVisible = false;
+            IsBlackVisible = IsNicknameBoxVisible;
+            IsMenuButtonsVisible = !IsNicknameBoxVisible;
         }
 
-        private void ConfirmNickname()
+        private async void ConfirmNickname()
         {
             string username = UserNameInput;
-            string message = validationMethods.ValidNickNameCheck(username);
+            string message = ValidationMethods.ValidNickNameCheck(username);
 
             if (message != "Дякую, ")
             {
@@ -189,8 +173,8 @@ namespace Hangman.ViewModel
             }
 
             Stat = new Statistics(username, 0, 0, new Dictionary<char, int>(), 0, false, false, false);
-            statMethods.Save(Stat);
-            Stat = statMethods.Load();
+            await StatMethods.SaveAsync(Stat);
+            Stat = await StatMethods.LoadAsync();
 
             UserNameInput = string.Empty;
             NicknameMode(false);
@@ -206,8 +190,7 @@ namespace Hangman.ViewModel
                 return;
 
             Stat = new Statistics();
-            if (File.Exists("Stat.json"))
-                File.Delete("Stat.json");
+            StatMethods.Delete();
 
             NicknameMode(true);
         }

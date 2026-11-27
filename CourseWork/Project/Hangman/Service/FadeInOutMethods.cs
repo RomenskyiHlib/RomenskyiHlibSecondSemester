@@ -8,7 +8,7 @@ using System.Windows.Media.Animation;
 
 namespace Hangman
 {
-    class FadeInOutMethods
+    static class FadeInOutMethods
     {
         public static void FadeIn(UIElement element, double durationSeconds)
         {

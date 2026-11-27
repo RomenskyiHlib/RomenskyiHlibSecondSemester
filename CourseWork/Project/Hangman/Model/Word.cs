@@ -12,17 +12,18 @@ namespace Hangman.Model
     {
         public string TargetWord { get; }
         private List<char> guessedLetters = new List<char>();
-        public Word()
+        private Word(string targetWord)
         {
-            TargetWord = WordGeneration().ToUpper();
+            TargetWord = targetWord.ToUpper();
         }
 
-        private string WordGeneration()
+        public static async Task<Word> CreateAsync()
         {
             Random random = new Random();
-            List<string> words = JsonSerializer.Deserialize<List<string>>(File.ReadAllText("Words.json")) ?? new List<string>(); ;
+            using FileStream stream = new FileStream("Words.json", FileMode.Open);
+            List<string> words = await JsonSerializer.DeserializeAsync<List<string>>(stream) ?? new List<string>();
             int index = random.Next(words.Count);
-            return words[index];
+            return new Word(words[index]);
         }
 
         public bool CheckLetter(char letter)

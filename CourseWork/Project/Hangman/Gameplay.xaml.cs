@@ -23,18 +23,16 @@ namespace Hangman
     {
         private GameplayViewModel viewModel;
         private AnimationMethods animationMethods = new AnimationMethods();
-        private ButtonCreate buttonCreate = new ButtonCreate();
-        private UpdateStatMethods updateStatMethods = new UpdateStatMethods();
-        private StatMethods statMethods = new StatMethods();
 
         private DispatcherTimer? closeWindowTimer;
         private int frameCount = 8;
         private int currentFrame = 1;
         private bool isRoundFinished = false;
+        private bool isDefeatSaved = false;
         public Gameplay()
         {
             InitializeComponent();
-            viewModel = new GameplayViewModel(updateStatMethods, statMethods);
+            viewModel = new GameplayViewModel();
             viewModel.OnWrongLetter = HandleWrongLetterAnimation;
             viewModel.OnRoundFinished = StartFinishTimer;
             viewModel.ShowMessage = ShowInfoMessage;
@@ -49,6 +47,11 @@ namespace Hangman
 
         }
 
+        private async void Window_Loaded(object sender, RoutedEventArgs e)
+        {
+            await viewModel.InitializeAsync();
+        }
+
         private void CreateAlphabetButtons()
         {
             string alphabet = "АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ";
@@ -58,7 +61,9 @@ namespace Hangman
             {
                 for (int j = 0; j < alphabet.Length / 4 + 1; j++)
                 {
-                    Button letter = buttonCreate.BCreate(j, i, index, alphabet);
+                    Button letter = ButtonCreate.BCreate(j, i, index, alphabet);
+                    letter.Command = viewModel.GuessLetterCommand;
+                    letter.CommandParameter = alphabet[index];
                     letter.Click += Letter_Click;
                     letter.Style = (Style)TryFindResource("MainButtonStyle");
                     Letters.Children.Add(letter);
@@ -74,10 +79,8 @@ namespace Hangman
 
         private void Letter_Click(object sender, RoutedEventArgs e)
         {
-            if (sender is Button button && button.Content is string text && text.Length > 0)
+            if (sender is Button button)
             {
-                char letter = text[0];
-                viewModel.GuessLetterCommand.Execute(letter);
                 button.Visibility = Visibility.Collapsed;
             }
         }
@@ -124,8 +127,11 @@ namespace Hangman
             Close();
         }
 
-        private void Window_Closing(object sender, System.ComponentModel.CancelEventArgs e)
+        private async void Window_Closing(object sender, System.ComponentModel.CancelEventArgs e)
         {
+            if (isDefeatSaved)
+                return;
+
             if (viewModel.IsEasterEgg)
             {
                 Menu menu = new Menu();
@@ -143,9 +149,12 @@ namespace Hangman
                     return;
                 }
 
-                updateStatMethods.Defeats();
+                e.Cancel = true;
+                await viewModel.DefeatAsync();
+                isDefeatSaved = true;
                 Menu menu = new Menu();
                 menu.Show();
+                Close();
             }
             else
             {
