@@ -3,28 +3,40 @@
   "WorkspaceRootPath": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\communication.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:communication.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\viewmodel\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:viewmodel\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\gameplay.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:gameplay.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\viewmodel\\gameplayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:viewmodel\\gameplayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\menu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:menu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\viewmodel\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:viewmodel\\menuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\service\\statmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:service\\statmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\communication.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:communication.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\communication.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:communication.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\model\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:model\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\gameplay.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:gameplay.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\viewmodel\\gameplayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:viewmodel\\gameplayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\menu.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -39,10 +51,6 @@
       "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:model\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\model\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:model\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\service\\validationmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:service\\validationmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -55,20 +63,12 @@
       "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:service\\fadeinoutmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\service\\statmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:service\\statmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\message.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:message.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\gameplayresult.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:gameplayresult.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\communication.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|solutionrelative:communication.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{527E285C-2E3A-43F2-82B6-57CD94A94BBC}|Hangman.csproj|d:\\romenskyihlibsecondsemester\\coursework\\project\\hangman\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -110,43 +110,20 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "RelayCommand.cs",
-              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\RelayCommand.cs",
-              "RelativeDocumentMoniker": "RelayCommand.cs",
-              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\RelayCommand.cs",
-              "RelativeToolTip": "RelayCommand.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAABoAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T16:44:23.29Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Gameplay.xaml.cs",
-              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Gameplay.xaml.cs",
-              "RelativeDocumentMoniker": "Gameplay.xaml.cs",
-              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Gameplay.xaml.cs",
-              "RelativeToolTip": "Gameplay.xaml.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T13:53:52.347Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "MenuViewModel.cs",
-              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\ViewModel\\MenuViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModel\\MenuViewModel.cs",
-              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\ViewModel\\MenuViewModel.cs",
-              "RelativeToolTip": "ViewModel\\MenuViewModel.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAAAHYAAAAcAAAAAAAAAA==",
+              "Title": "StatMethods.cs",
+              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Service\\StatMethods.cs",
+              "RelativeDocumentMoniker": "Service\\StatMethods.cs",
+              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Service\\StatMethods.cs",
+              "RelativeToolTip": "Service\\StatMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T16:51:50.865Z"
+              "WhenOpened": "2026-11-17T17:40:08.553Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -156,26 +133,14 @@
               "RelativeDocumentMoniker": "Menu.xaml.cs",
               "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Menu.xaml.cs",
               "RelativeToolTip": "Menu.xaml.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAAACsAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAQwIUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-31T19:01:51.325Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Communication.xaml.cs",
-              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml.cs",
-              "RelativeDocumentMoniker": "Communication.xaml.cs",
-              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml.cs",
-              "RelativeToolTip": "Communication.xaml.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAxwDEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T18:37:38.857Z",
+              "WhenOpened": "2026-10-31T19:01:51.325Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "GameplayViewModel.cs",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\ViewModel\\GameplayViewModel.cs",
               "RelativeDocumentMoniker": "ViewModel\\GameplayViewModel.cs",
@@ -183,11 +148,89 @@
               "RelativeToolTip": "ViewModel\\GameplayViewModel.cs",
               "ViewState": "AgIAAEYAAAAAAAAAAAAswFEAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T18:55:10.327Z"
+              "WhenOpened": "2026-11-25T18:55:10.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuViewModel.cs",
+              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\ViewModel\\MenuViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\MenuViewModel.cs",
+              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\ViewModel\\MenuViewModel.cs",
+              "RelativeToolTip": "ViewModel\\MenuViewModel.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAAAM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T16:51:50.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Communication.xaml.cs",
+              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml.cs",
+              "RelativeDocumentMoniker": "Communication.xaml.cs",
+              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml.cs",
+              "RelativeToolTip": "Communication.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:37:38.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Communication.xaml",
+              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml",
+              "RelativeDocumentMoniker": "Communication.xaml",
+              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml",
+              "RelativeToolTip": "Communication.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-21T18:19:06.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Gameplay.xaml.cs",
+              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Gameplay.xaml.cs",
+              "RelativeDocumentMoniker": "Gameplay.xaml.cs",
+              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Gameplay.xaml.cs",
+              "RelativeToolTip": "Gameplay.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-31T13:53:52.347Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "Word.cs",
+              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Model\\Word.cs",
+              "RelativeDocumentMoniker": "Model\\Word.cs",
+              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Model\\Word.cs",
+              "RelativeToolTip": "Model\\Word.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T18:55:23.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "RelayCommand.cs",
+              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\RelayCommand.cs",
+              "RelativeToolTip": "RelayCommand.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T16:44:23.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Menu.xaml",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Menu.xaml",
               "RelativeDocumentMoniker": "Menu.xaml",
@@ -198,7 +241,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Gameplay.xaml",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Gameplay.xaml",
               "RelativeDocumentMoniker": "Gameplay.xaml",
@@ -209,7 +252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "Statistics.cs",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Model\\Statistics.cs",
               "RelativeDocumentMoniker": "Model\\Statistics.cs",
@@ -217,23 +260,12 @@
               "RelativeToolTip": "Model\\Statistics.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAAHkAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T17:25:19.554Z"
+              "WhenOpened": "2026-11-17T17:25:19.554Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Word.cs",
-              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Model\\Word.cs",
-              "RelativeDocumentMoniker": "Model\\Word.cs",
-              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Model\\Word.cs",
-              "RelativeToolTip": "Model\\Word.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAswDQAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T18:55:23.521Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "ValidationMethods.cs",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Service\\ValidationMethods.cs",
               "RelativeDocumentMoniker": "Service\\ValidationMethods.cs",
@@ -241,11 +273,12 @@
               "RelativeToolTip": "Service\\ValidationMethods.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-19T20:57:43.224Z"
+              "WhenOpened": "2026-11-19T20:57:43.224Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "UpdateStatMethods.cs",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Service\\UpdateStatMethods.cs",
               "RelativeDocumentMoniker": "Service\\UpdateStatMethods.cs",
@@ -253,11 +286,12 @@
               "RelativeToolTip": "Service\\UpdateStatMethods.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T11:54:00.762Z"
+              "WhenOpened": "2026-11-21T11:54:00.762Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "FadeInOutMethods.cs",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Service\\FadeInOutMethods.cs",
               "RelativeDocumentMoniker": "Service\\FadeInOutMethods.cs",
@@ -265,23 +299,12 @@
               "RelativeToolTip": "Service\\FadeInOutMethods.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAmwCcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T15:33:56.151Z"
+              "WhenOpened": "2026-11-09T15:33:56.151Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "StatMethods.cs",
-              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Service\\StatMethods.cs",
-              "RelativeDocumentMoniker": "Service\\StatMethods.cs",
-              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Service\\StatMethods.cs",
-              "RelativeToolTip": "Service\\StatMethods.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAuwA4AAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T17:40:08.553Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Message.xaml",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Message.xaml",
               "RelativeDocumentMoniker": "Message.xaml",
@@ -292,7 +315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "GameplayResult.xaml",
               "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\GameplayResult.xaml",
               "RelativeDocumentMoniker": "GameplayResult.xaml",
@@ -300,17 +323,6 @@
               "RelativeToolTip": "GameplayResult.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-24T17:47:43.18Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Communication.xaml",
-              "DocumentMoniker": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml",
-              "RelativeDocumentMoniker": "Communication.xaml",
-              "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\Communication.xaml",
-              "RelativeToolTip": "Communication.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-21T18:19:06.493Z"
             },
             {
               "$type": "Document",
@@ -322,7 +334,8 @@
               "RelativeToolTip": "AssemblyInfo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T19:27:56.541Z"
+              "WhenOpened": "2026-11-26T19:27:56.541Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -334,7 +347,8 @@
               "RelativeToolTip": "LinesMethods.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAAA0AAABcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-11T19:12:17.202Z"
+              "WhenOpened": "2026-11-11T19:12:17.202Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -346,7 +360,8 @@
               "RelativeToolTip": "ButtonCreate.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T11:46:11.557Z"
+              "WhenOpened": "2026-11-21T11:46:11.557Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -358,7 +373,8 @@
               "RelativeToolTip": "Service\\AnimationMethods.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T17:34:09.614Z"
+              "WhenOpened": "2026-11-09T17:34:09.614Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -369,7 +385,8 @@
               "ToolTip": "D:\\RomenskyiHlibSecondSemester\\CourseWork\\Project\\Hangman\\App.xaml",
               "RelativeToolTip": "App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-10-31T17:47:19.358Z"
+              "WhenOpened": "2026-10-31T17:47:19.358Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -381,7 +398,8 @@
               "RelativeToolTip": "GameplayResult.xaml.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAAwwB8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T16:06:21.074Z"
+              "WhenOpened": "2026-11-21T16:06:21.074Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -393,7 +411,8 @@
               "RelativeToolTip": "App.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T13:52:24.186Z"
+              "WhenOpened": "2026-11-26T13:52:24.186Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -405,7 +424,8 @@
               "RelativeToolTip": "Message.xaml.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAzwDUAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T13:51:58.185Z"
+              "WhenOpened": "2026-11-26T13:51:58.185Z",
+              "EditorCaption": ""
             }
           ]
         }
