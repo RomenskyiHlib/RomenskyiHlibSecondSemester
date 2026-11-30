@@ -4,6 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Linq;
+using System.Security.Policy;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Input;
@@ -20,6 +21,7 @@ namespace Hangman.ViewModel
         private string easterEggSequence = "";
         private bool isEasterEgg = false;
         private bool isProcessing = false;
+        private bool isEasterEggEqualWord = false;
 
         public Action? OnWrongLetter { get; set; }
         public Action? OnRoundFinished { get; set; }
@@ -75,6 +77,11 @@ namespace Hangman.ViewModel
             get { return isEasterEgg; }
         }
 
+        public bool IsEasterEggEqualWord
+        {
+            get { return isEasterEggEqualWord; }
+        }
+
         public ICommand GuessLetterCommand { get; }
 
         public GameplayViewModel()
@@ -84,7 +91,11 @@ namespace Hangman.ViewModel
 
         public async Task InitializeAsync()
         {
-            word = await Word.CreateAsync();
+            Word newWord;
+            do {
+                newWord = await Word.CreateAsync();
+            } while (!newWord.WordValidation());
+            word = newWord;
             DisplayWord = word.MaskedWord();
             CommandManager.InvalidateRequerySuggested();
         }
@@ -144,10 +155,24 @@ namespace Hangman.ViewModel
             CommandManager.InvalidateRequerySuggested();
         }
 
+        private bool EasterEggsEqualTargetWord(string easterWord)
+        {
+            if (easterWord.Equals(word.TargetWord))
+            {
+                ShowMessage?.Invoke($"{easterWord} - Який збіг. Не проти дати вам цю гру як перемогу. Але нумо зіграємо ще раз.");           
+                isEasterEggEqualWord = true;
+                CloseWithEasterEgg?.Invoke();
+                return true;
+            }
+            return false;
+        }
+
         private async Task<bool> CheckEasterEggsAsync()
         {
-            if (easterEggSequence.EndsWith("ВИХІД"))
+            if (easterEggSequence.EndsWith(EasterConst.easterExit))
             {
+                if (EasterEggsEqualTargetWord(EasterConst.easterExit))
+                    return false;
                 await UpdateStatMethods.EasterEggExitAsync();
                 isEasterEgg = true;
                 ShowMessage?.Invoke("Хочете так втекти? Оригінально. За винахідливість цю гру зарахую як перемогу.");
@@ -155,8 +180,10 @@ namespace Hangman.ViewModel
                 return true;
             }
 
-            if (easterEggSequence.EndsWith("ШИБЕН"))
+            if (easterEggSequence.EndsWith(EasterConst.easterHangman))
             {
+                if(EasterEggsEqualTargetWord(EasterConst.easterHangman))
+                    return false;
                 await UpdateStatMethods.EasterEggHangmanAsync();
                 isEasterEgg = true;
                 ShowMessage?.Invoke("ШИБЕНИЦЯ");
@@ -164,8 +191,10 @@ namespace Hangman.ViewModel
                 return true;
             }
 
-            if (easterEggSequence.EndsWith("ХТОЯ"))
+            if (easterEggSequence.EndsWith(EasterConst.easterWhoAmI))
             {
+                if(EasterEggsEqualTargetWord(EasterConst.easterWhoAmI))
+                     return false;
                 await UpdateStatMethods.EasterEggWhoIAmAsync();
                 isEasterEgg = true;
                 Statistics stat = await StatMethods.LoadAsync();

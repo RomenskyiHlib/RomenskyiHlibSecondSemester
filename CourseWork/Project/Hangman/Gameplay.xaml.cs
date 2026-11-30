@@ -129,6 +129,13 @@ namespace Hangman
 
         private async void Window_Closing(object sender, System.ComponentModel.CancelEventArgs e)
         {
+            if (viewModel.IsEasterEggEqualWord)
+            {
+                Gameplay window = new Gameplay();
+                window.Show();
+                return;
+            }
+
             if (isDefeatSaved)
                 return;
 

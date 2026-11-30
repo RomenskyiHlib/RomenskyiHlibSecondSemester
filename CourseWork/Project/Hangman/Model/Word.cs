@@ -10,6 +10,7 @@ namespace Hangman.Model
 {
     public class Word
     {
+        private static readonly Random random = new Random();
         public string TargetWord { get; }
         private List<char> guessedLetters = new List<char>();
         private Word(string targetWord)
@@ -19,7 +20,6 @@ namespace Hangman.Model
 
         public static async Task<Word> CreateAsync()
         {
-            Random random = new Random();
             using FileStream stream = new FileStream("Words.json", FileMode.Open);
             List<string> words = await JsonSerializer.DeserializeAsync<List<string>>(stream) ?? new List<string>();
             int index = random.Next(words.Count);
@@ -62,6 +62,21 @@ namespace Hangman.Model
                 if (!guessedLetters.Contains(TargetWord[i]))
                     return false;
             }
+            return true;
+        }
+
+        public bool WordValidation()
+        {
+            if(string.IsNullOrWhiteSpace(TargetWord)) 
+                return false;
+            if (TargetWord.Length >= 8 || TargetWord.Length < 3)
+                return false;
+            foreach (char character in TargetWord)
+            {
+                if (!"АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ".Contains(character))
+                return false;
+            }
+            
             return true;
         }
     }

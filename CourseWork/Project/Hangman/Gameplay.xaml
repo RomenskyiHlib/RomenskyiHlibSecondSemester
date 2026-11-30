@@ -25,7 +25,7 @@
         <Image Source="/Images/Bg blackboard.png" Stretch="Fill" Grid.ColumnSpan="4" Grid.RowSpan="5"/>
         <Image Name ="Hangman" Stretch="Fill" Grid.Row="1" Grid.RowSpan="3" Grid.Column="1" Height="450" Width="350" HorizontalAlignment="Left"/>
         <TextBlock Name="Dialog" Text="{Binding DialogText}" Grid.Row="1" Grid.Column="2" Foreground="LightYellow" FontFamily="{StaticResource ComicJensFont}" FontSize="24" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxWidth="300" VerticalAlignment="Center" TextAlignment="Center"/>
-        <TextBlock Name="Word" Text="{Binding DisplayWord}" Grid.Row="3" Grid.Column="2" Foreground="LightGreen" FontFamily="{StaticResource ComicJensFont}" FontSize="55" HorizontalAlignment="Center"/>
+        <TextBlock Name="Word" Text="{Binding DisplayWord}" Grid.Row="3" Grid.Column="2" Foreground="LightGreen" FontFamily="{StaticResource ComicJensFont}" FontSize="50" HorizontalAlignment="Center"/>
             <Grid Name="Letters" Grid.Row="2" Grid.Column="2">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition/>
